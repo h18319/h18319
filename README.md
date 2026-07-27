@@ -13,7 +13,7 @@
 
 ## 🚀 Open to opportunities
 
-I'm currently **open to full-time roles (CDI) and freelance missions**, in Lille, Paris or remote.
+I'm currently **open to full-time roles (CDI) and freelance missions**, in Lille, Montpellier or remote.
 
 What I'm looking for:
 
